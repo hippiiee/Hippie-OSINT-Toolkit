@@ -383,7 +383,6 @@ export default function HippieOSINTToolkit({ selectedTool = null }: { selectedTo
 
           {/* Main content */}
           <main className="tool-content min-w-0 flex-1 p-4 md:p-6 overflow-auto bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-all duration-300">
-            {selectedTool && <VulnotesPromotion />}
             {renderTool()}
             {!selectedTool && <VulnotesPromotion detailed />}
           </main>
